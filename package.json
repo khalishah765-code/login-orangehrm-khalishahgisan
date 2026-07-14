@@ -1,0 +1,16 @@
+{
+  "name": "tugas-sanber",
+  "version": "1.0.0",
+  "description": "",
+  "main": "pekan.ui.cy.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.18.1"
+  }
+}
